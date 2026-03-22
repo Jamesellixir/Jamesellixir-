@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Hey, I'm James 👋
+# Hey, I'm Kenula 👋
 ### Founder @ StarForge · AI Automation Developer · BSc AI & Data Science (IIT / RGU)
 
 *"Turning AI complexity into business simplicity."*
